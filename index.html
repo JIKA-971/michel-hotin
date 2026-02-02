@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Le Gosier – Passons à l’action</title>
+  <meta name="description" content="Un projet clair et humain pour Le Gosier. Rejoignez le mouvement.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <h1>Le Gosier mérite mieux</h1>
+    <p>
+      Un projet sérieux, humain et concret pour améliorer le quotidien
+      des Gosiériens.
+    </p>
+
+    <!-- VIDEO -->
+    <div class="video-container">
+      <video controls poster="video/preview.jpg">
+        <source src="video/presentation.mp4" type="video/mp4">
+        Votre navigateur ne supporte pas la vidéo.
+      </video>
+    </div>
+
+    <a href="#agir" class="btn">Je passe à l’action</a>
+  </header>
+
+  <!-- AXES -->
+  <section class="axes">
+    <div class="grid">
+      <div class="card">
+        <h3>Cadre de vie</h3>
+        <p>Propreté, espaces publics entretenus, respect de l’environnement.</p>
+      </div>
+      <div class="card">
+        <h3>Sécurité & respect</h3>
+        <p>Prévention, tranquillité publique et dialogue avec les habitants.</p>
+      </div>
+      <div class="card">
+        <h3>Jeunesse & emploi</h3>
+        <p>Opportunités locales et avenir durable pour nos jeunes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="agir">
+    <h2>Rejoignez le mouvement</h2>
+    <p>
+      Plus nous sommes nombreux, plus notre voix compte.
+      Passez à l’action maintenant.
+    </p>
+
+    <form id="supportForm">
+      <input type="text" id="name" placeholder="Votre prénom" required>
+      <input type="email" id="email" placeholder="Votre email" required>
+      <button type="submit">Je soutiens le projet</button>
+      <p id="message"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 – Projet citoyen pour Le Gosier
+    <span>
+      Conformément à la réglementation électorale – Responsable de publication : [Nom]
+    </span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
